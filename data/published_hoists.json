@@ -1021,5 +1021,16 @@
     "beam": "W8×18",
     "defl": 0.164,
     "date": "2026-12-03"
+  },
+  {
+    "hoist_name": "2-Ton (4,000 Lb) Overhead Hoist on 14-Ft Span",
+    "slug": "2-ton-4000-lb-overhead-hoist-on-14-ft-span-ibeam-sling-calculator",
+    "title": "2-Ton (4,000 Lb) Overhead Hoist on 14-Ft Span I-Beam Deflection, Trolley & Sling Angle Calculator (2026)",
+    "description": "Calculate exact A36 steel I-beam deflection (0.26\" vs 0.28\" L/600 limit on W8×18 Wide-Flange), 5.25\" trolley flange fit, and ASME B30.9 2-leg sling tension (2,309 lbs @ 60°) for 2-Ton (4,000 Lb) Overhead Hoist on 14-Ft Span.",
+    "tons": 2.0,
+    "span_ft": 14,
+    "beam": "W8×18",
+    "defl": 0.26,
+    "date": "2026-12-04"
   }
 ]
