@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/hoist-beam-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>5-Ton (10,000 Lb) Overhead Hoist on 14-Ft Span I-Beam Deflection, Trolley & Sling Angle Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/hoist-beam-index/5-ton-10000-lb-overhead-hoist-on-14-ft-span-ibeam-sling-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/hoist-beam-index/5-ton-10000-lb-overhead-hoist-on-14-ft-span-ibeam-sling-calculator.html</guid>
+      <description>Calculate exact A36 steel I-beam deflection (0.275" vs 0.28" L/600 limit on W10×26 Wide-Flange), 5.77" trolley flange fit, and ASME B30.9 2-leg sling tension (5,774 lbs @ 60°) for 5-Ton (10,000 Lb) Overhead Hoist on 14-Ft Span.</description>
+    </item>
+    <item>
       <title>5-Ton (10,000 Lb) Overhead Hoist on 12-Ft Span I-Beam Deflection, Trolley & Sling Angle Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/hoist-beam-index/5-ton-10000-lb-overhead-hoist-on-12-ft-span-ibeam-sling-calculator.html</link>
       <guid>https://hanifsalman11.github.io/hoist-beam-index/5-ton-10000-lb-overhead-hoist-on-12-ft-span-ibeam-sling-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/hoist-beam-index/electric-chain-hoist-milwaukee-ibeam-sling-calculator.html</link>
       <guid>https://hanifsalman11.github.io/hoist-beam-index/electric-chain-hoist-milwaukee-ibeam-sling-calculator.html</guid>
       <description>Calculate exact A36 steel I-beam deflection (0.122" vs 0.24" L/600 limit on W8×24 Wide-Flange), 5.5" trolley flange fit, and ASME B30.9 2-leg sling tension (2,309 lbs @ 60°) for Electric Chain Hoist Milwaukee.</description>
-    </item>
-    <item>
-      <title>Log Splitter I-Beam Deflection, Trolley & Sling Angle Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/hoist-beam-index/log-splitter-ibeam-sling-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/hoist-beam-index/log-splitter-ibeam-sling-calculator.html</guid>
-      <description>Calculate exact A36 steel I-beam deflection (0.122" vs 0.24" L/600 limit on W8×24 Wide-Flange), 5.5" trolley flange fit, and ASME B30.9 2-leg sling tension (2,309 lbs @ 60°) for Log Splitter.</description>
     </item>
   </channel>
 </rss>
