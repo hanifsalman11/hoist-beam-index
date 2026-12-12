@@ -1175,5 +1175,16 @@
     "beam": "W8×24",
     "defl": 0.174,
     "date": "2026-12-11"
+  },
+  {
+    "hoist_name": "5-Ton (10,000 Lb) Overhead Hoist on 12-Ft Span",
+    "slug": "5-ton-10000-lb-overhead-hoist-on-12-ft-span-ibeam-sling-calculator",
+    "title": "5-Ton (10,000 Lb) Overhead Hoist on 12-Ft Span I-Beam Deflection, Trolley & Sling Angle Calculator (2026)",
+    "description": "Calculate exact A36 steel I-beam deflection (0.173\" vs 0.24\" L/600 limit on W10×26 Wide-Flange), 5.77\" trolley flange fit, and ASME B30.9 2-leg sling tension (5,774 lbs @ 60°) for 5-Ton (10,000 Lb) Overhead Hoist on 12-Ft Span.",
+    "tons": 5.0,
+    "span_ft": 12,
+    "beam": "W10×26",
+    "defl": 0.173,
+    "date": "2026-12-12"
   }
 ]
